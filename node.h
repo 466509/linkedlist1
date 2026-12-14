@@ -4,13 +4,19 @@
 #include <iostream>
 using namespace std;
 
+class Student{
+ public:
+  Student* getStudent();
+};
+
 class Node{
  public:
   Node();
   ~Node();
-  void setNext(Node*);
+  void setNext(Node* nextNode);
   Node* getNext();
- private: 
+ private:
+  Node* next;
 };
 
 #endif
