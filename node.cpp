@@ -1,6 +1,14 @@
 #include "node.h"
+#include "student.h"
+
+Node::Node(Student* newStudent) {
+  student = newStudent;
+  next = NULL;
+}
 
 Node::~Node() {
+  delete student;
+  student = NULL;
   next = NULL;
 }
 
