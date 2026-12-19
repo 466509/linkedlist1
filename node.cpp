@@ -1,5 +1,4 @@
 #include "node.h"
-#include "student.h"
 
 Node::Node(Student* newStudent) {
   student = newStudent;
