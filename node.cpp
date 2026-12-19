@@ -1,4 +1,5 @@
 #include "node.h"
+#include "student.h"
 
 Node::Node(Student* newStudent) {
   student = newStudent;
@@ -6,7 +7,6 @@ Node::Node(Student* newStudent) {
 }
 
 Node::~Node() {
-  delete student;
   student = NULL;
   next = NULL;
 }
@@ -20,5 +20,5 @@ Student* Node::getStudent() {
 }
 
 void Node::setNext(Node* nextNode){
-  next = nextNode
+  next = nextNode;
 }

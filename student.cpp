@@ -6,9 +6,6 @@ Student::Student(const char* n, int i, float g) {
   gpa = g;
 }
 
-Student::~Student() {
-}
-
 const char* Student::getName() const {
   return name;
 }
